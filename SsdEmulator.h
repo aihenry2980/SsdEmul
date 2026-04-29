@@ -18,6 +18,11 @@ class SsdEmulator
 public:
     explicit SsdEmulator(DeviceConfig config);
 
+    [[nodiscard]] const DeviceConfig& GetConfig() const
+    {
+        return config_;
+    }
+
     void PrintIdentify(std::ostream& out) const;
     void PrintStats(std::ostream& out) const;
 

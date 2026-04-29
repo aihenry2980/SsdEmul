@@ -12,7 +12,7 @@ inline constexpr std::uint64_t KiB = 1024ULL;
 inline constexpr std::uint64_t MiB = 1024ULL * KiB;
 inline constexpr std::uint64_t GiB = 1024ULL * MiB;
 
-inline constexpr std::size_t kLbaSize = 4096;
+inline constexpr std::size_t kLbaSize = 512;
 inline constexpr std::size_t kPhysicalPageSize = 16 * 1024;
 inline constexpr std::size_t kMaxSlotsPerPhysicalPage = kPhysicalPageSize / kLbaSize;
 inline constexpr std::size_t kInvalidIndex = std::numeric_limits<std::size_t>::max();
@@ -32,7 +32,7 @@ enum class PageState
 
 struct DeviceConfig
 {
-    std::size_t mappingPageSize = 4096;
+    std::size_t mappingPageSize = 16 * 1024;
     NandType nandType = NandType::Tlc;
     std::size_t channels = 2;
     std::size_t lunsPerChannel = 2;

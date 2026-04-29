@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="SsdEmul.vcxproj" />
+  <Project Path="SsdEmul.vcxproj" Id="7be64ed6-8fa8-4fd5-a008-d648992d4913" />
 </Solution>
